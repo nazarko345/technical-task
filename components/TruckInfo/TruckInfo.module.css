@@ -1,0 +1,95 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.infoContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.infoSmallerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33333;
+  color: var(--main);
+  font-family: var(--font-family);
+}
+
+.secondWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  max-width: 275px;
+  flex-wrap: wrap;
+}
+
+.rating {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: var(--main);
+  font-family: var(--font-family);
+
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+}
+
+.starIcon {
+  fill: var(--rating);
+}
+
+.location {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--main);
+  font-family: var(--font-family);
+
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+}
+
+.price {
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.33333;
+  color: var(--main);
+  font-family: var(--font-family);
+}
+
+.gallery {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+}
+
+.img {
+  border-radius: 10px;
+  /* width: 292px;
+  height: 312px; */
+}
+
+.descriprion {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  font-family: var(--font-family);
+}
